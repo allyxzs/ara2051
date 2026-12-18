@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "name": "Water pump",
+      "drift_pct": 4,
+      "sensor_coverage_pct": 92,
+      "latency_ms": 120
+    },
+    {
+      "name": "Greenhouse bay",
+      "drift_pct": 7,
+      "sensor_coverage_pct": 85,
+      "latency_ms": 200
+    },
+    {
+      "name": "Server rack",
+      "drift_pct": 2,
+      "sensor_coverage_pct": 98,
+      "latency_ms": 40
+    },
+    {
+      "name": "Elevator car",
+      "drift_pct": 9,
+      "sensor_coverage_pct": 78,
+      "latency_ms": 260
+    },
+    {
+      "name": "Cold room",
+      "drift_pct": 5,
+      "sensor_coverage_pct": 88,
+      "latency_ms": 150
+    },
+    {
+      "name": "Hydraulic press",
+      "drift_pct": 13,
+      "sensor_coverage_pct": 64,
+      "latency_ms": 340
+    }
+  ]
+}
